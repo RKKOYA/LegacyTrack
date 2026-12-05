@@ -273,7 +273,6 @@ The resource packs provide .json files that redefines this sound events to speci
     { "name": "music/game/living_mice",   		"stream": true },
     { "name": "music/game/mice_on_venus", 		"stream": true },
     { "name": "music/game/minecraft",     		"stream": true },
-    { "name": "music/game/wet_hands",     		"stream": true },
     { "name": "music/game/oxygene",       		"stream": true },
     { "name": "music/game/sweden",        		"stream": true },
     { "name": "music/game/subwoofer_lullaby", 	"stream": true },
