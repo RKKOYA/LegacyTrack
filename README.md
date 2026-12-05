@@ -48,6 +48,7 @@ The project aims to play the Minecraft background music as follows:
   * Minecraft
   * Wet Hands
   * Oxygene
+  * Subwoofer Lullaby
   * Sweden
 * Creative (every biome including underwater):
   * Aria Math
