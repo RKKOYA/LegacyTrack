@@ -276,7 +276,7 @@ The resource packs provide .json files that redefines this sound events to speci
     { "name": "music/game/minecraft",     		"stream": true },
     { "name": "music/game/oxygene",       		"stream": true },
     { "name": "music/game/sweden",        		"stream": true },
-    { "name": "music/game/subwoofer_lullaby", 	"stream": true },
+    { "name": "music/game/subwoofer_lullaby",	 	"stream": true },
     { "name": "music/game/wet_hands",     		"stream": true }
 
   ]
