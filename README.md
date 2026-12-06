@@ -48,6 +48,7 @@ The project aims to play the Minecraft background music as follows:
   * Minecraft
   * Wet Hands
   * Oxygene
+  * Subwoofer Lullaby
   * Sweden
 * Creative (every biome including underwater):
   * Aria Math
@@ -265,18 +266,19 @@ The resource packs provide .json files that redefines this sound events to speci
   "replace": true,
   "sounds":
   [
-    { "name": "music/game/clark",         "stream": true },
-    { "name": "music/game/danny",         "stream": true },
-    { "name": "music/game/dry_hands",     "stream": true },
-    { "name": "music/game/haggstrom",     "stream": true },
-    { "name": "music/game/key",           "stream": true },
-    { "name": "music/game/living_mice",   "stream": true },
-    { "name": "music/game/mice_on_venus", "stream": true },
-    { "name": "music/game/minecraft",     "stream": true },
-    { "name": "music/game/wet_hands",     "stream": true },
-    { "name": "music/game/oxygene",       "stream": true },
-    { "name": "music/game/sweden",        "stream": true },
-    { "name": "music/game/wet_hands",     "stream": true }
+    { "name": "music/game/clark",         		"stream": true },
+    { "name": "music/game/danny",         		"stream": true },
+    { "name": "music/game/dry_hands",     		"stream": true },
+    { "name": "music/game/haggstrom",     		"stream": true },
+    { "name": "music/game/key",           		"stream": true },
+    { "name": "music/game/living_mice",   		"stream": true },
+    { "name": "music/game/mice_on_venus", 		"stream": true },
+    { "name": "music/game/minecraft",     		"stream": true },
+    { "name": "music/game/oxygene",       		"stream": true },
+    { "name": "music/game/sweden",        		"stream": true },
+    { "name": "music/game/subwoofer_lullaby",	 	"stream": true },
+    { "name": "music/game/wet_hands",     		"stream": true }
+
   ]
 }
 ```
